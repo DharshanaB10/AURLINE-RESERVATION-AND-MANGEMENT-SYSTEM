@@ -1,0 +1,385 @@
+.register-page{
+
+min-height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.55),
+rgba(0,0,0,.55)
+),
+url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:40px;
+
+}
+
+
+
+.register-overlay{
+
+max-width:1200px;
+
+width:100%;
+
+display:grid;
+
+grid-template-columns:1fr 450px;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+
+
+.register-left{
+
+color:white;
+
+}
+
+
+
+.register-left h1{
+
+font-size:55px;
+
+color:#FFD54F;
+
+}
+
+
+
+.register-left h2{
+
+font-size:38px;
+
+}
+
+
+
+.register-left p{
+
+font-size:18px;
+
+line-height:1.8;
+
+max-width:500px;
+
+}
+
+
+
+.register-features div{
+
+margin-top:20px;
+
+padding:18px;
+
+background:
+rgba(255,255,255,.15);
+
+border-radius:15px;
+
+backdrop-filter:blur(15px);
+
+font-size:18px;
+
+}
+
+
+
+.register-features span{
+
+margin-left:15px;
+
+}
+
+
+
+
+.register-card{
+
+background:
+rgba(255,255,255,.18);
+
+backdrop-filter:blur(25px);
+
+padding:40px;
+
+border-radius:30px;
+
+color:white;
+
+box-shadow:
+0 20px 40px rgba(0,0,0,.4);
+
+}
+
+
+
+.register-image{
+
+width:100px;
+
+height:100px;
+
+display:block;
+
+margin:auto;
+
+border-radius:50%;
+
+background:white;
+
+padding:10px;
+
+}
+
+
+
+.register-card h2{
+
+text-align:center;
+
+font-size:32px;
+
+}
+
+
+
+.register-card p{
+
+text-align:center;
+
+}
+
+
+
+.form-row{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:15px;
+
+}
+
+
+
+.register-card label{
+
+display:block;
+
+margin-top:15px;
+
+margin-bottom:7px;
+
+font-weight:600;
+
+}
+
+
+
+.register-card input{
+
+width:100%;
+
+height:50px;
+
+border:none;
+
+outline:none;
+
+border-radius:12px;
+
+padding:0 15px;
+
+font-size:16px;
+
+}
+
+
+
+.register-btn{
+
+width:100%;
+
+height:55px;
+
+margin-top:25px;
+
+border:none;
+
+border-radius:15px;
+
+background:
+linear-gradient(
+135deg,
+#2563eb,
+#0ea5e9
+);
+
+color:white;
+
+font-size:17px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+
+
+.register-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+
+
+.register-error{
+
+background:#ff4d4f;
+
+padding:12px;
+
+border-radius:10px;
+
+text-align:center;
+
+}
+
+
+
+.login-link a{
+
+color:#FFD54F;
+
+font-weight:bold;
+
+text-decoration:none;
+
+}
+
+
+
+
+@media(max-width:900px){
+
+.register-overlay{
+
+grid-template-columns:1fr;
+
+}
+
+
+.register-left{
+
+display:none;
+
+}
+
+}
+
+
+
+@media(max-width:600px){
+
+.register-card{
+
+padding:25px;
+
+}
+
+
+.form-row{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* ==========================
+   TEXT VISIBILITY FIX
+========================== */
+
+.register-card h2{
+    color:white;
+}
+
+.register-card p{
+    color:white;
+}
+
+
+/* Labels */
+
+.register-card label{
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+
+/* Input Text */
+
+.register-card input{
+
+    color:#111827;
+
+    background:white;
+
+}
+
+
+/* Placeholder */
+
+.register-card input::placeholder{
+
+    color:#6b7280;
+
+}
+
+
+/* Login Link */
+
+.login-link{
+
+    color:white;
+
+}
+
+
+.login-link a{
+
+    color:#FFD54F;
+
+}
+
+
+/* Error message */
+
+.register-error{
+
+    color:white;
+
+}

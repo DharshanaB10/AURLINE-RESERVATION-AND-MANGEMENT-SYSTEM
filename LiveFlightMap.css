@@ -1,0 +1,491 @@
+.livemap-page {
+  max-width: 1240px;
+}
+
+/* ===================== HERO ===================== */
+
+.livemap-hero {
+  margin-bottom: 22px;
+}
+
+.livemap-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--blue);
+  background: var(--blue-light);
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.livemap-radar-spin {
+  animation: livemap-spin 2.6s linear infinite;
+}
+
+@keyframes livemap-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.livemap-hero h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  color: var(--text);
+}
+
+.livemap-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.livemap-stat {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.livemap-stat strong {
+  color: var(--text);
+}
+
+.livemap-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-boarding { background: #f59e0b; }
+.dot-enroute { background: #2563eb; }
+.dot-landed { background: #16a34a; }
+
+/* ===================== TOOLBAR ===================== */
+
+.livemap-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.livemap-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 9px 14px;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 220px;
+  max-width: 380px;
+  color: var(--text-muted);
+}
+
+.livemap-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.livemap-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.livemap-filter-chip {
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.livemap-filter-chip:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.livemap-filter-chip.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+/* ===================== LAYOUT ===================== */
+
+.livemap-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.livemap-sidebar {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 10px;
+  max-height: 560px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.livemap-sidebar-empty {
+  padding: 20px 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.livemap-flight-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: 0.15s;
+}
+
+.livemap-flight-row:hover {
+  background: var(--bg);
+}
+
+.livemap-flight-row.active {
+  background: var(--blue-light);
+  border-color: var(--blue);
+}
+
+.livemap-flight-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.livemap-flight-row-main strong {
+  color: var(--text);
+  font-size: 13.5px;
+}
+
+.livemap-flight-row-main span {
+  font-size: 11.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.livemap-phase-pill {
+  flex-shrink: 0;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.phase-boarding.livemap-phase-pill { background: #fef3c7; color: #92400e; }
+.phase-enroute.livemap-phase-pill { background: #dbeafe; color: #1d4ed8; }
+.phase-landed.livemap-phase-pill { background: #dcfce7; color: #15803d; }
+
+/* ===================== CANVAS ===================== */
+
+.livemap-canvas {
+  position: relative;
+  background: #0b2545;
+  border-radius: 18px;
+  overflow: hidden;
+  min-height: 420px;
+  border: 1px solid var(--border);
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.45);
+}
+
+.livemap-ocean {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 20%, #123a63 0%, #0b2545 55%, #071a33 100%);
+}
+
+.livemap-world-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  opacity: 0.9;
+  user-select: none;
+  pointer-events: none;
+}
+
+.livemap-ocean-fallback {
+  background-image:
+    radial-gradient(ellipse at 30% 20%, #123a63 0%, #0b2545 55%, #071a33 100%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 48px);
+}
+
+.livemap-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.livemap-route {
+  fill: none;
+  stroke: rgba(148, 180, 255, 0.35);
+  stroke-width: 1.4;
+  stroke-dasharray: 2 5;
+}
+
+.livemap-route-active {
+  stroke: url(#livemapRoute);
+  stroke-width: 2.4;
+  stroke-dasharray: none;
+  opacity: 1;
+}
+
+.livemap-airport-dot {
+  fill: #cfe0ff;
+  opacity: 0.85;
+}
+
+.livemap-airport-glow {
+  fill: #60a5fa;
+  opacity: 0.18;
+}
+
+.livemap-airport-label {
+  fill: rgba(226, 236, 255, 0.75);
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.livemap-markers {
+  position: absolute;
+  inset: 0;
+}
+
+.livemap-marker {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: left 1s linear, top 1s linear, filter 0.2s;
+}
+
+.livemap-marker svg {
+  transition: transform 0.9s linear;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.5));
+}
+
+.livemap-marker.phase-boarding svg { color: #fbbf24; }
+.livemap-marker.phase-enroute svg { color: #60a5fa; }
+.livemap-marker.phase-landed svg { color: #4ade80; }
+
+.livemap-marker.active svg {
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.8));
+}
+
+.livemap-marker-pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0;
+}
+
+.livemap-marker.phase-enroute .livemap-marker-pulse {
+  animation: livemap-pulse 2s ease-out infinite;
+  color: #60a5fa;
+}
+
+@keyframes livemap-pulse {
+  0% { transform: scale(0.3); opacity: 0.5; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+.livemap-legend {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: flex;
+  gap: 14px;
+  background: rgba(8, 16, 34, 0.6);
+  backdrop-filter: blur(6px);
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 11.5px;
+  color: #e2e8f0;
+}
+
+.livemap-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ===================== DETAIL CARD ===================== */
+
+.livemap-detail {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 230px;
+  background: rgba(10, 18, 38, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(148, 180, 255, 0.25);
+  border-radius: 14px;
+  padding: 14px;
+  color: #e2e8f0;
+}
+
+.livemap-detail-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.livemap-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding-right: 16px;
+}
+
+.livemap-detail-head strong {
+  font-size: 14px;
+}
+
+.livemap-detail-head .muted {
+  font-size: 11.5px;
+  color: #94a3b8;
+}
+
+.livemap-detail-route {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.livemap-detail-route span {
+  color: #60a5fa;
+  margin: 0 4px;
+}
+
+.livemap-detail-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.livemap-detail-rows .muted {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #94a3b8;
+}
+
+.livemap-detail-btn {
+  width: 100%;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(148, 180, 255, 0.4);
+  color: #fff;
+}
+
+.livemap-detail-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* ===================== DISCLAIMER ===================== */
+
+.livemap-disclaimer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 12px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+@media (max-width: 900px) {
+  .livemap-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .livemap-sidebar {
+    max-height: 220px;
+  }
+
+  .livemap-canvas {
+    min-height: 360px;
+  }
+
+  .livemap-detail {
+    width: auto;
+    left: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .livemap-hero h1 {
+    font-size: 22px;
+  }
+
+  .livemap-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .livemap-search {
+    max-width: none;
+  }
+}

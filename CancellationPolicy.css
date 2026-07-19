@@ -1,0 +1,111 @@
+.policy-page {
+
+    padding:30px;
+
+    background:#f8fafc;
+
+    min-height:100vh;
+
+}
+
+
+.policy-page h1 {
+
+    font-size:32px;
+
+    color:#0f172a;
+
+}
+
+
+
+.policy-grid {
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+
+
+.policy-card {
+
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.policy-card svg {
+
+    color:#2563eb;
+
+    width:35px;
+
+}
+
+
+
+.policy-card h3 {
+
+    margin-top:15px;
+
+}
+
+
+
+.policy-card p {
+
+    color:#64748b;
+
+}
+
+
+
+.refund-process {
+
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+}
+
+
+
+.refund-process li {
+
+    margin:12px;
+
+}
+
+
+
+@media(max-width:768px){
+
+.policy-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

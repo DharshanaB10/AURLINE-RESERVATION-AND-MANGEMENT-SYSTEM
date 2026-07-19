@@ -1,0 +1,63 @@
+.carbon-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+}
+
+.carbon-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.carbon-stat-card {
+  background: var(--card-bg);
+  border-top: 5px solid var(--teal);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+}
+.carbon-stat-card .stat-value { font-size: 1.5rem; font-weight: 800; margin-top: 6px; }
+.carbon-stat-card .stat-label { color: var(--text-muted); font-size: 0.82rem; margin-top: 2px; }
+
+.carbon-tier-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin-bottom: 22px;
+  font-size: 0.95rem;
+  box-shadow: var(--shadow);
+}
+
+.offset-option-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+.offset-option-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+.offset-amount { font-size: 1.3rem; font-weight: 800; color: var(--teal); }
+.offset-kg { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px; }
+
+.carbon-page .card-panel code {
+  background: var(--blue-light);
+  color: var(--blue);
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.82rem;
+}

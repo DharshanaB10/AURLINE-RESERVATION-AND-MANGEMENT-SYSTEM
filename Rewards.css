@@ -1,0 +1,94 @@
+.rewards-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+}
+
+.rewards-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.rewards-header h2 { margin: 0 0 4px; }
+
+.rewards-balance-card {
+  background: linear-gradient(135deg, var(--purple), var(--blue) 55%, var(--teal));
+  color: #fff;
+  border-radius: 16px;
+  padding: 16px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 220px;
+  box-shadow: 0 10px 28px rgba(124, 92, 255, 0.35);
+}
+.rewards-balance-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.9;
+}
+.rewards-balance-value { font-size: 2rem; font-weight: 800; font-family: "Poppins", sans-serif; }
+.rewards-balance-sub { font-size: 0.78rem; opacity: 0.85; margin-top: 2px; }
+
+.reward-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.reward-card {
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  border-top: 5px solid transparent;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.reward-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.reward-icon { font-size: 2.1rem; margin-bottom: 8px; }
+.reward-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.reward-card p { color: var(--text-muted); font-size: 0.86rem; margin: 0 0 14px; flex: 1; }
+.reward-cost {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+  color: var(--navy);
+}
+[data-theme="dark"] .reward-cost { color: var(--text); }
+
+.reward-teal { border-top-color: var(--teal); }
+.reward-teal .reward-cost { color: var(--teal); }
+.reward-blue { border-top-color: var(--blue); }
+.reward-blue .reward-cost { color: var(--blue); }
+.reward-orange { border-top-color: var(--orange); }
+.reward-orange .reward-cost { color: var(--orange); }
+.reward-purple { border-top-color: var(--purple); }
+.reward-purple .reward-cost { color: var(--purple); }
+.reward-pink { border-top-color: var(--pink); }
+.reward-pink .reward-cost { color: var(--pink); }
+.reward-gold { border-top-color: var(--gold); }
+.reward-gold .reward-cost { color: var(--gold); }
+
+.rewards-history code {
+  background: var(--blue-light);
+  color: var(--blue);
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 640px) {
+  .rewards-header { flex-direction: column; align-items: stretch; }
+  .rewards-balance-card { align-items: center; text-align: center; }
+}
